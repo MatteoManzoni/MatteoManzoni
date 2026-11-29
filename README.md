@@ -10,11 +10,11 @@ Building at [Docplanner](https://github.com/Docplanner). I enjoy making infrastr
 ![GitHub trophies](./assets/trophies.svg)
 
 <!-- profile-stats:start -->
-<!-- Updated 2026-11-28 UTC -->
-![PRs merged: 6,375](https://img.shields.io/badge/PRs%20merged-6%2C375-bd93f9?style=flat-square&labelColor=282a36)
-![Merged in 2026: 4,812](https://img.shields.io/badge/Merged%20in%202026-4%2C812-50fa7b?style=flat-square&labelColor=282a36)
-![Merged last 30 days: 2,469](https://img.shields.io/badge/Merged%20last%2030%20days-2%2C469-8be9fd?style=flat-square&labelColor=282a36)
-![PRs reviewed: 4,850](https://img.shields.io/badge/PRs%20reviewed-4%2C850-ffb86c?style=flat-square&labelColor=282a36)
+<!-- Updated 2026-11-29 UTC -->
+![PRs merged: 6,603](https://img.shields.io/badge/PRs%20merged-6%2C603-bd93f9?style=flat-square&labelColor=282a36)
+![Merged in 2026: 5,040](https://img.shields.io/badge/Merged%20in%202026-5%2C040-50fa7b?style=flat-square&labelColor=282a36)
+![Merged last 30 days: 2,691](https://img.shields.io/badge/Merged%20last%2030%20days-2%2C691-8be9fd?style=flat-square&labelColor=282a36)
+![PRs reviewed: 4,851](https://img.shields.io/badge/PRs%20reviewed-4%2C851-ffb86c?style=flat-square&labelColor=282a36)
 <!-- profile-stats:end -->
 
 ## Things I build
