@@ -11,9 +11,9 @@ Building at [Docplanner](https://github.com/Docplanner). I enjoy making infrastr
 
 <!-- profile-stats:start -->
 <!-- Updated 2026-12-16 UTC -->
-![PRs merged: 8,602](https://img.shields.io/badge/PRs%20merged-8%2C602-bd93f9?style=flat-square&labelColor=282a36)
-![Merged in 2026: 7,039](https://img.shields.io/badge/Merged%20in%202026-7%2C039-50fa7b?style=flat-square&labelColor=282a36)
-![Merged last 30 days: 3,805](https://img.shields.io/badge/Merged%20last%2030%20days-3%2C805-8be9fd?style=flat-square&labelColor=282a36)
+![PRs merged: 8,627](https://img.shields.io/badge/PRs%20merged-8%2C627-bd93f9?style=flat-square&labelColor=282a36)
+![Merged in 2026: 7,064](https://img.shields.io/badge/Merged%20in%202026-7%2C064-50fa7b?style=flat-square&labelColor=282a36)
+![Merged last 30 days: 3,830](https://img.shields.io/badge/Merged%20last%2030%20days-3%2C830-8be9fd?style=flat-square&labelColor=282a36)
 ![PRs reviewed: 5,021](https://img.shields.io/badge/PRs%20reviewed-5%2C021-ffb86c?style=flat-square&labelColor=282a36)
 <!-- profile-stats:end -->
 
