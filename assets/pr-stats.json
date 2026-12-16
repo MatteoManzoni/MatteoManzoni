@@ -1,15 +1,15 @@
 {
   "username": "MatteoManzoni",
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "year": 2026,
-  "windowStart": "2026-11-16",
+  "windowStart": "2026-11-17",
   "scope": "Public and accessible private repositories",
   "counts": {
-    "merged": 8555,
-    "created": 9958,
-    "reviewed": 5016,
-    "mergedYear": 6992,
-    "mergedRecent": 3798,
-    "open": 722
+    "merged": 8602,
+    "created": 10016,
+    "reviewed": 5021,
+    "mergedYear": 7039,
+    "mergedRecent": 3805,
+    "open": 728
   }
 }
