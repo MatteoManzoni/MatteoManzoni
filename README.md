@@ -10,10 +10,10 @@ Building at [Docplanner](https://github.com/Docplanner). I enjoy making infrastr
 ![GitHub trophies](./assets/trophies.svg)
 
 <!-- profile-stats:start -->
-<!-- Updated 2026-12-25 UTC -->
-![PRs merged: 8,678](https://img.shields.io/badge/PRs%20merged-8%2C678-bd93f9?style=flat-square&labelColor=282a36)
-![Merged in 2026: 7,115](https://img.shields.io/badge/Merged%20in%202026-7%2C115-50fa7b?style=flat-square&labelColor=282a36)
-![Merged last 30 days: 2,996](https://img.shields.io/badge/Merged%20last%2030%20days-2%2C996-8be9fd?style=flat-square&labelColor=282a36)
+<!-- Updated 2026-12-26 UTC -->
+![PRs merged: 8,679](https://img.shields.io/badge/PRs%20merged-8%2C679-bd93f9?style=flat-square&labelColor=282a36)
+![Merged in 2026: 7,116](https://img.shields.io/badge/Merged%20in%202026-7%2C116-50fa7b?style=flat-square&labelColor=282a36)
+![Merged last 30 days: 2,749](https://img.shields.io/badge/Merged%20last%2030%20days-2%2C749-8be9fd?style=flat-square&labelColor=282a36)
 ![PRs reviewed: 5,021](https://img.shields.io/badge/PRs%20reviewed-5%2C021-ffb86c?style=flat-square&labelColor=282a36)
 <!-- profile-stats:end -->
 
